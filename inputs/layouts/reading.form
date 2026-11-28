@@ -1,0 +1,4 @@
+layout reader
+field name display [0,14) codec utf8
+field note quoted three_states
+carry original opaque and revision

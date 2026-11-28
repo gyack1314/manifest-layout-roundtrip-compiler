@@ -1,0 +1,37 @@
+{
+  "edits": [
+    {
+      "id": "rename",
+      "record": "a",
+      "edition": "A",
+      "values": {
+        "name": "海舟"
+      }
+    },
+    {
+      "id": "limit",
+      "record": "a",
+      "edition": "A",
+      "values": {
+        "name": "海港商船",
+        "note": "ok"
+      }
+    },
+    {
+      "id": "unknown",
+      "record": "blank",
+      "edition": null,
+      "values": {
+        "note": "Y"
+      }
+    },
+    {
+      "id": "convert",
+      "record": "a",
+      "edition": "reader",
+      "values": {
+        "name": "海港商船"
+      }
+    }
+  ]
+}

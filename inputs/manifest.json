@@ -1,0 +1,9 @@
+{
+  "files": {
+    "layouts/box-a.form": "28aac78ac39704b2997ebd3a45573b47de7850b4e1ed0e851b8fdc6aeaa878b0",
+    "layouts/box-b.form": "c615ccf3e21798e5f6c5f84d60a5eb557e8ce658b56c068d3ff286011f4a0be2",
+    "layouts/reading.form": "1d676b8b0a43cbae3e4db3fced39eebdde37d97ac950df4bafcb33647e96f8ef",
+    "records.json": "a9564252a491b7e8fee1d765760fb22e069ca6ec37d46900acc3ce83f62ffb56",
+    "requests.json": "c09e7cf2f2a16923c72f3c7202842cf2b720286e732a1b1deecda2f2f1762e7b"
+  }
+}

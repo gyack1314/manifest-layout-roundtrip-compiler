@@ -1,0 +1,6 @@
+layout A when first in ["A"," "]
+field kind bytes [0,1)
+field name bytes [1,8) codec utf8 pad " "
+field note bytes [8,11) blank missing
+opaque legacy bytes [11,14)
+checksum xor8 hex_ascii at 14

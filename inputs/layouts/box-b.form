@@ -1,0 +1,6 @@
+layout B when first in ["B"," "]
+field kind bytes [0,1)
+field name display [1,6) codec utf8 pad " "
+field note display [6,9) blank clear
+opaque tail until checksum
+checksum xor8 hex_ascii at last
